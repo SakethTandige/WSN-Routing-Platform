@@ -1,0 +1,7 @@
+,,energy_consumed_j,energy_consumed_j,energy_consumed_j,energy_per_reading_uj,energy_per_reading_uj,energy_per_reading_uj,delivery_ratio,delivery_ratio,delivery_ratio,scheduled_delivery_ratio,scheduled_delivery_ratio,scheduled_delivery_ratio,feasible_fraction,feasible_fraction,feasible_fraction,average_round_time_s,average_round_time_s,average_round_time_s,loss_observed,loss_observed,loss_observed
+,,count,mean,std,count,mean,std,count,mean,std,count,mean,std,count,mean,std,count,mean,std,count,mean,std
+nodes,algorithm,,,,,,,,,,,,,,,,,,,,,
+54,leach,5,25.911396326008475,0.10154402800784514,5,479.84067270386066,1.8804449631082845,5,1.0,0.0,5,1.0,0.0,5,1.0,0.0,5,0.06945521283943672,0.0027995277395298558,5,0.0,0.0
+54,proposed,5,20.01220943999104,0.0,5,370.5964711109452,0.0,5,1.0,0.0,5,1.0,0.0,5,1.0,0.0,5,0.21440202652013393,0.22805266070161706,5,0.0,0.0
+54,pso,5,20.140771738007412,0.007298611453909742,5,372.97725440754465,0.1351594713687,5,1.0,0.0,5,1.0,0.0,5,1.0,0.0,5,0.09637053734036163,0.019700311362353416,5,0.0,0.0
+100,proposed,1,45.7421634889258,,1,457.421634889258,,1,1.0,,1,1.0,,1,1.0,,1,0.7352707084994763,,1,0.0,

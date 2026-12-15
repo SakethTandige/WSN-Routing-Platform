@@ -1,0 +1,4 @@
+nodes,seed,algorithm,rounds,heads,energy_consumed_j,energy_per_reading_uj,generated,delivered,delivery_ratio,scheduled_delivery_ratio,feasible_fraction,first_functional_loss,loss_observed,average_round_time_s
+500,42,proposed,10,2,4.6192450986368385,923.8490197273677,5000,5000,1.0,1.0,1.0,,0,13.335035349999817
+500,42,leach,10,2,5.932913611214644,1186.5827222429289,5000,5000,1.0,1.0,1.0,,0,11.434355340000184
+500,42,pso,10,2,4.907109321104144,981.421864220829,5000,5000,1.0,1.0,1.0,,0,12.69307653000069

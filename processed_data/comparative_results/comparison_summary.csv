@@ -1,0 +1,4 @@
+algorithm,rounds,initial_energy_j,residual_energy_j,energy_consumed_j,alive_nodes,first_node_death,delivery_ratio,reported_mean_round_time_s
+DEACMR,2000,162.0,111.30273498996225,50.69726501003775,54,Not reached,1.0,0.061793
+LEACH-style,2000,162.0,110.05530571996351,51.94469428003649,54,Not reached,1.0,0.052266
+PSO,2000,162.0,121.46279309497758,40.537206905022416,53,1909,0.9997219879713464,0.086733

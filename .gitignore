@@ -1,0 +1,8 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+*.zip
+data/data.txt
+processed_data/intel_berkeley_cleaned.csv
